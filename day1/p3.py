@@ -1,0 +1,5 @@
+a=int(input("Enter the length of the cube"))
+print(a*a*a)
+r=int(input("Enter the radius of cylinder"))
+h=int(input("Enter the height of the cylinder"))
+print(3.14(r*r*h))

@@ -1,0 +1,10 @@
+cno=input("Enter consumer number")
+cname=input("Enter consumer name")
+pr=int(input("Enter the present month reading"))
+lr=int(input("Enter the lat month reading"))
+ctu=pr+lr
+cb=float(ctu*3.80)
+print("consumer number",cno)
+print("consumer name",cname)
+print("current bill",cb)
+print(f"consumer name {cname} current bill {cb}")
